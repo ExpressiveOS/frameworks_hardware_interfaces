@@ -56,10 +56,14 @@ aidl_interface {
             version: "2",
             imports: [],
         },
+        {
+            version: "3",
+            imports: [],
+        },
 
     ],
     host_supported: true,
-    frozen: false,
+    frozen: true,
 }
 
 aconfig_declarations {
